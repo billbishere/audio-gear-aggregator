@@ -1,0 +1,178 @@
+{
+  "title" : "Daily feed 2026-11-29",
+  "gathered" : "2026-11-29",
+  "window" : {
+    "from" : "2026-11-28",
+    "to" : "2026-11-29"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "brand" : "Sennheiser",
+      "model" : "HD490 Pro",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/sennheiser-hd-490-pro-headphone-review.53935/",
+      "title" : "Sennheiser HD 490 Pro Headphone Review",
+      "source" : "ASR",
+      "posted" : "2026-11-29"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Sennheiser",
+      "model" : "HD 490 Pro",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/sennheiser-hd-490-pro-headphone-review.53935/",
+      "title" : "Sennheiser HD 490 Pro Headphone Review",
+      "source" : "ASR",
+      "posted" : "2026-11-29"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Meze",
+      "model" : "Poet",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/dan-clark-e3-or-meze-audio-poet-or-what-for-premium-planars-as-endgame-purchase.74217/",
+      "title" : "Dan Clark E3 or Meze Audio Poet, or what for \"premium\" planars as endgame purchase?",
+      "source" : "ASR",
+      "posted" : "2026-11-29"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "JCALLY",
+      "model" : "JM20",
+      "type" : "AMP_DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/jcally-jm20-headphone-dongle-review.58749/",
+      "title" : "JCALLY JM20 Headphone Dongle Review",
+      "source" : "ASR",
+      "posted" : "2026-11-28"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Beyerdynamic",
+      "model" : "T1",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/beyerdynamic-t1-3rd-gen-out-now.938562/",
+      "title" : "Beyerdynamic T1 3rd Gen out now",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-29"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Meze",
+      "model" : "109 Pro",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/meze-audio-109-pro.963482/",
+      "title" : "Meze Audio 109 Pro",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-29"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Fostex",
+      "model" : "T50RP",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/fostex-t50rp-incremental-mods-and-measurements.618659/",
+      "title" : "Fostex T50RP Incremental Mods and Measurements",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-29"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Sony",
+      "model" : "MDR-7506",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/oh-noes-sony-mdr-7506-vintage-destroys-current-production.981930/",
+      "title" : "Oh noes... Sony MDR-7506 vintage destroys current production",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-28"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Cambridge",
+      "model" : "Audio Melomania P100",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/cambridge-audio-melomania-p100-wireless-headphones.973389/",
+      "title" : "Cambridge Audio Melomania P100 Wireless Headphones",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-29"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "64 Audio",
+      "model" : "Nio",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/upgrading-from-64-audio-nio-better-soundstage-and-imaging-without-losing-musicality.982099/",
+      "title" : "Upgrading from 64 Audio Nio: Better Soundstage and Imaging Without Losing Musicality",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-29"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Drop & Airist Audio",
+      "model" : "R-2R DAC",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/musician-taurus-r2r-dac.971955/",
+      "title" : "Musician Taurus R2R DAC",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-29"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "AMP_DAC",
+      "brand" : "Muse HiFi",
+      "model" : "M3 Ultra",
+      "sinad_db" : "81",
+      "msrp" : "110",
+      "msrp_currency" : "USD",
+      "tags" : "asr-reviewed, dac-amp",
+      "notes" : "Measured by Audio Science Review: SINAD 81 dB (amirm, 2026-11-28)."
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/muse-hifi-m3-ultra-tube-dac-amp.74720/",
+      "title" : "ASR review: Muse HiFi M3 Ultra",
+      "source" : "ASR",
+      "posted" : "2026-11-28",
+      "snippet" : "Measured by amirm: SINAD 81 dB."
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "brand" : "O-NOORUS",
+      "model" : "D4 Pro",
+      "sinad_db" : "88",
+      "msrp" : "170",
+      "msrp_currency" : "USD",
+      "tags" : "asr-reviewed, asr-recommended, multifunction",
+      "notes" : "Measured by Audio Science Review: SINAD 88 dB (mcdn, 2026-11-29), recommended."
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/o-noorus-d4-pro-review.74721/",
+      "title" : "ASR review: O-NOORUS D4 Pro",
+      "source" : "ASR",
+      "posted" : "2026-11-29",
+      "snippet" : "Measured by mcdn: SINAD 88 dB, recommended."
+    } ]
+  } ]
+}
