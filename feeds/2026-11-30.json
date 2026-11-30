@@ -1,0 +1,130 @@
+{
+  "title" : "Daily feed 2026-11-30",
+  "gathered" : "2026-11-30",
+  "window" : {
+    "from" : "2026-11-29",
+    "to" : "2026-11-30"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "WH-1000XM6",
+      "brand" : "Sony"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/sony-wh-1000xm6-response-curve-and-eq-proposal-based-on-5-pro-reviews.64130/",
+      "title" : "Sony WH-1000XM6: Response Curve and EQ Proposal (Based on 5 Pro Reviews)",
+      "source" : "ASR",
+      "posted" : "2026-11-30"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "AMP_DAC",
+      "model" : "DX 1 II",
+      "brand" : "Topping"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/topping-dx1-ii-dac-hp-amp-review-ntty.71973/",
+      "title" : "Topping DX1 II DAC & HP Amp Review (NTTY)",
+      "source" : "ASR",
+      "posted" : "2026-11-29"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "AMP_DAC",
+      "model" : "DX1 II",
+      "brand" : "Topping"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/topping-dx1-ii-dac-hp-amp-review-ntty.71973/",
+      "title" : "Topping DX1 II DAC & HP Amp Review (NTTY)",
+      "source" : "ASR",
+      "posted" : "2026-11-29"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "HD 600",
+      "brand" : "Sennheiser"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-hd-600-impressions-thread.538255/",
+      "title" : "Sennheiser HD 600 Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-30"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Atticus",
+      "brand" : "ZMF"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/atticus-and-eikon-the-new-dynamic-driver-headphones-from-zmf.821782/",
+      "title" : "ATTICUS and EIKON, the new dynamic driver headphones from ZMF",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-30"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Eikon",
+      "brand" : "ZMF"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/atticus-and-eikon-the-new-dynamic-driver-headphones-from-zmf.821782/",
+      "title" : "ATTICUS and EIKON, the new dynamic driver headphones from ZMF",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-30"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "HD 820",
+      "brand" : "Sennheiser"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-hd820.846244/",
+      "title" : "Sennheiser HD820",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-30"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "AR5000",
+      "brand" : "AUNE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/impressions-aune-ar5000-full-size-open-headphones-with-mld-driver.971107/",
+      "title" : "Impressions | aune AR5000 Full-Size Open Headphones with MLD Driver",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-30"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "Zenith",
+      "brand" : "KZ"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/knowledge-zenith-kz-impressions-thread.698148/",
+      "title" : "Knowledge Zenith (KZ) impressions thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-30"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "Duality",
+      "brand" : "Nightjar"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/nightjar-acoustics-duality-impressions-and-discussion.975129/",
+      "title" : "Nightjar Acoustics Duality: Impressions and Discussion",
+      "source" : "HEAD_FI",
+      "posted" : "2026-11-30"
+    } ]
+  } ]
+}
