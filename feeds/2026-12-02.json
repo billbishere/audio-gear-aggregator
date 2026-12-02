@@ -1,0 +1,195 @@
+{
+  "title" : "Daily feed 2026-12-02",
+  "gathered" : "2026-12-02",
+  "window" : {
+    "from" : "2026-11-30",
+    "to" : "2026-12-02"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "brand" : "HEDD",
+      "model" : "HEDDphone",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/hedd-audio-heddphone-d1.67165/",
+      "title" : "HEDD Audio HEDDphone D1",
+      "source" : "ASR",
+      "posted" : "2026-12-01"
+    }, {
+      "url" : "https://www.head-fi.org/threads/hedd-d1-heddphone-with-first-in-world-tpcd-driver-technology-discussion-thread.978402/",
+      "title" : "HEDD D1 - HEDDphone with first in world TPCD-Driver Technology - Discussion Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-01"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Topping",
+      "model" : "A70 Pro",
+      "type" : "AMP"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/topping-a70-pro-hp-preamp-review.44636/",
+      "title" : "Topping A70 Pro HP & Preamp Review",
+      "source" : "ASR",
+      "posted" : "2026-11-30"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "TRN",
+      "model" : "Black Pearl",
+      "type" : "AMP_DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/review-of-trn-black-pearl-portable-usb-dac-headphone-amp-with-10-band-peq.64331/",
+      "title" : "Review of TRN Black Pearl: Portable USB DAC & Headphone Amp with 10-band PEQ",
+      "source" : "ASR",
+      "posted" : "2026-12-01"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Topping",
+      "model" : "DX5 II",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/topping-dx5ii-balanced-dac-and-headphone-amp-review.64264/",
+      "title" : "Topping DX5II Balanced DAC and Headphone Amp Review",
+      "source" : "ASR",
+      "posted" : "2026-12-01"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Topping",
+      "model" : "DX 1 II",
+      "type" : "AMP_DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/topping-dx1-ii-dac-hp-amp-review.72034/",
+      "title" : "Topping DX1 II DAC & HP Amp Review",
+      "source" : "ASR",
+      "posted" : "2026-12-01"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Topping",
+      "model" : "DX1 II",
+      "type" : "AMP_DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/topping-dx1-ii-dac-hp-amp-review.72034/",
+      "title" : "Topping DX1 II DAC & HP Amp Review",
+      "source" : "ASR",
+      "posted" : "2026-12-01"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "JDS Labs",
+      "model" : "Element",
+      "type" : "AMP_DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/jds-labs-element-iv-dac-hp-amp-with-eq-review.59002/",
+      "title" : "JDS Labs Element IV DAC & HP Amp with EQ Review",
+      "source" : "ASR",
+      "posted" : "2026-11-30"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "JDS Labs",
+      "model" : "Element IV",
+      "type" : "AMP_DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/jds-labs-element-iv-dac-hp-amp-with-eq-review.59002/",
+      "title" : "JDS Labs Element IV DAC & HP Amp with EQ Review",
+      "source" : "ASR",
+      "posted" : "2026-11-30"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Sennheiser",
+      "model" : "HD 660S2",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-hd-660s2-thread.966685/",
+      "title" : "Sennheiser HD 660S2 thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-01"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Bowers & Wilkins",
+      "model" : "P5",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/bowers-wilkins-p5-review.479152/",
+      "title" : "Bowers & Wilkins P5 Review",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-01"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Focal",
+      "model" : "Utopia",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/focal-utopia-owners-what-other-headphones-do-you-use-or-plan-to-buy.974648/",
+      "title" : "Focal Utopia Owners, What Other Headphones Do You use Or Plan To Buy?",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-01"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Audio-Technica",
+      "model" : "ATH-ADX3000",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/audio-technica-ath-adx3000-coming-in-late-2024.973804/",
+      "title" : "Audio-Technica ATH-ADX3000 - Coming in late 2024",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-01"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "AKG",
+      "model" : "K872",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/akgs-new-k872.803263/",
+      "title" : "AKG's new K872?",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-01"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Drop & Airist Audio",
+      "model" : "R-2R DAC",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/laiv-harmony-r2r-dac-impression-and-reviews.972522/",
+      "title" : "LAiV Harmony R2R DAC Impression and Reviews",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-01"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "N/A",
+      "model" : "DAC",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/laiv-harmony-r2r-dac-impression-and-reviews.972522/",
+      "title" : "LAiV Harmony R2R DAC Impression and Reviews",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-01"
+    } ]
+  } ]
+}
