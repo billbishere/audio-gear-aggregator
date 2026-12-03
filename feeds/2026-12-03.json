@@ -1,0 +1,130 @@
+{
+  "title" : "Daily feed 2026-12-03",
+  "gathered" : "2026-12-03",
+  "window" : {
+    "from" : "2026-12-02",
+    "to" : "2026-12-03"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "model" : "DAC",
+      "brand" : "N/A",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/fiio-ka13-new-portable-usb-dongle-dac-headphone-amp-combination.48093/",
+      "title" : "FiiO KA13 - new portable / USB dongle DAC & Headphone Amp combination",
+      "source" : "ASR",
+      "posted" : "2026-12-02"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Clear",
+      "brand" : "Focal",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/focal-clear-headphones.861727/",
+      "title" : "Focal Clear headphones",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-03"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Fidelio X2",
+      "brand" : "Philips",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/best-upgrade-from-philips-fidelio-x2-around-500-looking-for-a-real-step-up-blind-buy.982138/",
+      "title" : "Best Upgrade from Philips Fidelio X2 Around $500? Looking for a Real Step Up (Blind Buy)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-03"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Arya",
+      "brand" : "HIFIMAN",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/review-hifiman-arya-xs-he-1000-aftermarket-ear-pads-dekoni-ntrax.962987/",
+      "title" : "[Review] Hifiman Arya/XS/HE-1000/... aftermarket ear pads - Dekoni, NtraX",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-03"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HE1000",
+      "brand" : "HIFIMAN",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/review-hifiman-arya-xs-he-1000-aftermarket-ear-pads-dekoni-ntrax.962987/",
+      "title" : "[Review] Hifiman Arya/XS/HE-1000/... aftermarket ear pads - Dekoni, NtraX",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-03"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HE6",
+      "brand" : "HIFIMAN",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-he6-v2-adorama.959021/",
+      "title" : "HifiMan HE6 V2 Adorama",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-02"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HE-6",
+      "brand" : "HIFIMAN",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-he6-v2-adorama.959021/",
+      "title" : "HifiMan HE6 V2 Adorama",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-02"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Annihilator",
+      "brand" : "Elysian",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/elysian-annihilator-2023.967761/",
+      "title" : "Elysian Annihilator 2023",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-02"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "SE846",
+      "brand" : "Shure",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/shure-se846-impressions-thread.675219/",
+      "title" : "Shure SE846 Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-02"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HEDDphone",
+      "brand" : "HEDD",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.youtube.com/watch?v=RkwkGi1ZR-w",
+      "title" : "Why is the new HEDDphone DX polarizing?",
+      "source" : "YOUTUBE",
+      "posted" : "2026-12-02"
+    } ]
+  } ]
+}
