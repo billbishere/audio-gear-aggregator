@@ -1,0 +1,87 @@
+{
+  "title" : "Daily feed 2026-12-04",
+  "gathered" : "2026-12-04",
+  "window" : {
+    "from" : "2026-12-03",
+    "to" : "2026-12-04"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "brand" : "FiiO",
+      "model" : "FT5"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/fiio-ft5.969893/",
+      "title" : "Fiio FT5",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-04"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "brand" : "Dan Clark Audio",
+      "model" : "AEON Core"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/dan-clark-audio-aeon-core-the-engineering-the-measurements-the-interview.980511/",
+      "title" : "Dan Clark Audio AEON CORE: The Engineering, The Measurements, The Interview",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-04"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "brand" : "ZMF",
+      "model" : "Bokeh"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/zmf-bokeh-open-back-headphones.974425/",
+      "title" : "ZMF Bokeh - Open Back Headphones",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-03"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "brand" : "Austrian",
+      "model" : "Audio Hi-X20"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/austrian-audio-hi-x20-phenomenal-sound-for-peanuts.980995/",
+      "title" : "Austrian Audio Hi-X20: Phenomenal sound for peanuts !",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-03"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "brand" : "Focal",
+      "model" : "Stellia"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/focal-stellia-review-measurements-interview-head-fi-tv.899912/",
+      "title" : "Focal Stellia Review, Measurements, Interview - Head-Fi TV",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-03"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "AMP",
+      "brand" : "Buckeye",
+      "model" : "NCx252MP 6-channel",
+      "msrp" : "1350",
+      "msrp_currency" : "USD",
+      "tags" : "asr-reviewed, asr-recommended, speaker-amp",
+      "notes" : "Measured by Audio Science Review: SINAD 101 dB (amirm, 2026-12-03), recommended."
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/buckeye-ncx252mp-6-ch-amp-review.74803/",
+      "title" : "ASR review: Buckeye NCx252MP 6-channel",
+      "source" : "ASR",
+      "posted" : "2026-12-03",
+      "snippet" : "Measured by amirm: SINAD 101 dB, recommended."
+    } ]
+  } ]
+}
