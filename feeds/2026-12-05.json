@@ -1,0 +1,124 @@
+{
+  "title" : "Daily feed 2026-12-05",
+  "gathered" : "2026-12-05",
+  "window" : {
+    "from" : "2026-12-04",
+    "to" : "2026-12-05"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "brand" : "HIFIMAN",
+      "type" : "HEADPHONE",
+      "model" : "Sundara"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/hifiman-sundara-review-headphone.22529/",
+      "title" : "Hifiman Sundara Review (headphone)",
+      "source" : "ASR",
+      "posted" : "2026-12-05"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Qudelix",
+      "type" : "AMP_DAC",
+      "model" : "5K"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/qudelix-5k-plus-discussion-user-impressions.74285/",
+      "title" : "Qudelix-5K Plus discussion & user impressions",
+      "source" : "ASR",
+      "posted" : "2026-12-05"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Focal",
+      "type" : "HEADPHONE",
+      "model" : "Bathys"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/side-by-side-comparison-airpods-max-b-o-h95-dali-io-6-b-w-px8-ml-5909-m-d-mw75-focal-bathys-and-more.958727/",
+      "title" : "Side By Side Comparison - AirPods Max, B&O H95, Dali iO-6, B&W PX8, ML 5909, M&D MW75, Focal Bathys and more",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-05"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Dali",
+      "type" : "HEADPHONE",
+      "model" : "IO-6"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/side-by-side-comparison-airpods-max-b-o-h95-dali-io-6-b-w-px8-ml-5909-m-d-mw75-focal-bathys-and-more.958727/",
+      "title" : "Side By Side Comparison - AirPods Max, B&O H95, Dali iO-6, B&W PX8, ML 5909, M&D MW75, Focal Bathys and more",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-05"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "HIFIMAN",
+      "type" : "HEADPHONE",
+      "model" : "HE6"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-he6-remastered.980436/",
+      "title" : "HiFiMan - HE6 Remastered",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-04"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "HIFIMAN",
+      "type" : "HEADPHONE",
+      "model" : "HE-6"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-he6-remastered.980436/",
+      "title" : "HiFiMan - HE6 Remastered",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-04"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "ZiiGaat",
+      "type" : "IEM",
+      "model" : "Lush"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/new-1dd-x-4ba-ziigaat-lush-universal-iem.976606/",
+      "title" : "New 1DD X 4BA ZIIGAAT LUSH Universal IEM",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-04"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Schiit",
+      "type" : "DAC",
+      "model" : "Bifrost"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/schiit-bifrost-3.981255/",
+      "title" : "Schiit Bifrost 3",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-05"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "brand" : "SMSL",
+      "model" : "D400 MK2",
+      "sinad_db" : "125",
+      "msrp" : "649",
+      "msrp_currency" : "USD",
+      "tags" : "asr-reviewed, asr-recommended",
+      "notes" : "Measured by Audio Science Review: SINAD 125 dB (NTTY, 2026-12-04), recommended."
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/smsl-d400-mk2-dac-review-ntty.74821/",
+      "title" : "ASR review: SMSL D400 MK2",
+      "source" : "ASR",
+      "posted" : "2026-12-04",
+      "snippet" : "Measured by NTTY: SINAD 125 dB, recommended."
+    } ]
+  } ]
+}
