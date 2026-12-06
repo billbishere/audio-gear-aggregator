@@ -1,5 +1,5 @@
 {
-  "generated" : "2026-12-05T15:27:39.352180710Z",
+  "generated" : "2026-12-06T15:30:09.253887949Z",
   "latestApp" : {
     "version" : "1.2.1",
     "url" : "https://github.com/billbishere/audio-gear-aggregator/releases/tag/v1.2.1"
@@ -217,5 +217,9 @@
     "name" : "feeds/2026-12-05.json",
     "kind" : "feed",
     "sha256" : "6ba7f10fc3385ab7bad6ba311e202e10af178e210273176f61a51822c6ac23a8"
+  }, {
+    "name" : "feeds/2026-12-06.json",
+    "kind" : "feed",
+    "sha256" : "2b0569d4bf079eb9ee0d535bfb57daea0391e6d2e644760d759e5247169c50b4"
   } ]
 }

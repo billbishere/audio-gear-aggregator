@@ -1,0 +1,82 @@
+{
+  "title" : "Daily feed 2026-12-06",
+  "gathered" : "2026-12-06",
+  "window" : {
+    "from" : "2026-12-05",
+    "to" : "2026-12-06"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "brand" : "Philips",
+      "model" : "Fidelio X2",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/best-upgrade-from-philips-fidelio-x2-around-500-looking-for-a-genuine-step-up-blind-buy.74839/",
+      "title" : "Best Upgrade from Philips Fidelio X2 Around $500? Looking for a Genuine Step Up (Blind Buy)",
+      "source" : "ASR",
+      "posted" : "2026-12-06"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Sennheiser",
+      "model" : "HD 800 S",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/sennheiser-hd800s-review-headphone.18424/",
+      "title" : "Sennheiser HD800S Review (Headphone)",
+      "source" : "ASR",
+      "posted" : "2026-12-05"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Qudelix",
+      "model" : "T71",
+      "type" : "AMP_DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/qudelix-t71-portable-dsp-dac-hp-amp.68546/",
+      "title" : "Qudelix T71 Portable DSP DAC & HP Amp",
+      "source" : "ASR",
+      "posted" : "2026-12-05"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Ultimate Ears",
+      "model" : "UE350",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/ultimate-ears-ue-150-ue-250-ue-350-impressions-and-discussions.971550/",
+      "title" : "Ultimate Ears UE 150/UE 250/UE 350: Impressions and Discussions",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-06"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "T+A",
+      "model" : "Solitaire T",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/t-a-solitaire-t-wireless-headphone.964925/",
+      "title" : "T+A Solitaire T Wireless Headphone",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-05"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "N/A",
+      "model" : "DAC",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/denafrips-ares-r2r-discrete-ladder-dac-close-up-view.833690/",
+      "title" : "DENAFRIPS 'ARES' R2R discrete ladder DAC - close up view",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-06"
+    } ]
+  } ]
+}
