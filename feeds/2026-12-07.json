@@ -1,0 +1,190 @@
+{
+  "title" : "Daily feed 2026-12-07",
+  "gathered" : "2026-12-07",
+  "window" : {
+    "from" : "2026-12-06",
+    "to" : "2026-12-07"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "model" : "DT 700 Pro X",
+      "brand" : "Beyerdynamic",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/closed-back-for-extreme-metal-tech-death-black-doom-rock-blues-%E2%80%94-ft1-vs-dt-700-pro-x-vs-hd-480-pro-vs-dt-1770-mk2-and-dac-amp-advice-beyond-ka17.72697/",
+      "title" : "Closed-back for Extreme Metal (Tech-Death/Black/Doom) + Rock/Blues — FT1 vs DT 700 Pro X vs HD 480 PRO vs DT 1770 MK2? (And DAC/Amp advice beyond KA17",
+      "source" : "ASR",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "DT 1770",
+      "brand" : "Beyerdynamic",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/closed-back-for-extreme-metal-tech-death-black-doom-rock-blues-%E2%80%94-ft1-vs-dt-700-pro-x-vs-hd-480-pro-vs-dt-1770-mk2-and-dac-amp-advice-beyond-ka17.72697/",
+      "title" : "Closed-back for Extreme Metal (Tech-Death/Black/Doom) + Rock/Blues — FT1 vs DT 700 Pro X vs HD 480 PRO vs DT 1770 MK2? (And DAC/Amp advice beyond KA17",
+      "source" : "ASR",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "MDR-ZX110",
+      "brand" : "Sony",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/9-headphone-review-sony-mdr-zx110.19484/",
+      "title" : "$9 Headphone Review: Sony MDR-ZX110",
+      "source" : "ASR",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HD 620S",
+      "brand" : "Sennheiser",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/sennheiser-hd-620s-headphone-review.57952/",
+      "title" : "Sennheiser HD 620S Headphone Review",
+      "source" : "ASR",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HD 600",
+      "brand" : "Sennheiser",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/best-portable-dac-amp-for-hd600-300ohms.51799/",
+      "title" : "Best Portable DAC/AMP for HD600 (300ohms)",
+      "source" : "ASR",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Midgard",
+      "brand" : "Schiit",
+      "type" : "AMP"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/schiit-midgard-balanced-headphone-amp-review.48653/",
+      "title" : "Schiit Midgard Balanced Headphone Amp Review",
+      "source" : "ASR",
+      "posted" : "2026-12-06"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Edition XS",
+      "brand" : "HIFIMAN",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-edition-xs-launched.960155/",
+      "title" : "Hifiman Edition XS Launched",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "MDR-M1",
+      "brand" : "Sony",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sony-mdr-m1-studio-headphones.974075/",
+      "title" : "Sony MDR-M1 | studio headphones",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Bokeh",
+      "brand" : "ZMF",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/zmf-bokeh-closed-back-semi-portable.969961/",
+      "title" : "ZMF BOKEH - Closed Back (Semi-Portable)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Bokeh Closed",
+      "brand" : "ZMF",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/zmf-bokeh-closed-back-semi-portable.969961/",
+      "title" : "ZMF BOKEH - Closed Back (Semi-Portable)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Sora",
+      "brand" : "Intime",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/intime-sora-giant-killer-iems-from-japan.833462/",
+      "title" : "Intime SORA: Giant killer IEMs from Japan?",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "IE 900",
+      "brand" : "Sennheiser",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-ie-900-left-channel-cutting-out-not-the-cable.967302/",
+      "title" : "Sennheiser IE 900 left channel cutting out (not the cable)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-06"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "DAC",
+      "brand" : "N/A",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/from-analog-to-digital-%E2%80%94-a-hunt-for-a-fatigue-free-dac.981518/",
+      "title" : "From Analog to Digital — A Hunt for a Fatigue-Free DAC",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "D900",
+      "brand" : "Topping",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/topping-d900-thoughts-and-reviews.974176/",
+      "title" : "Topping D900 Thoughts and Reviews",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "R-2R DAC",
+      "brand" : "Drop & Airist Audio",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.youtube.com/watch?v=_QfI4Olb8HA",
+      "title" : "THE Affordable R2R DAC || $289",
+      "source" : "YOUTUBE",
+      "posted" : "2026-12-06"
+    } ]
+  } ]
+}
