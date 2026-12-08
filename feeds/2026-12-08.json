@@ -1,0 +1,123 @@
+{
+  "title" : "Daily feed 2026-12-08",
+  "gathered" : "2026-12-08",
+  "window" : {
+    "from" : "2026-12-07",
+    "to" : "2026-12-08"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "brand" : "HIFIMAN",
+      "model" : "Arya",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/looking-for-a-replacement-for-my-hifiman-arya-organic-headphone.74879/",
+      "title" : "Looking for a replacement for my HIFIMAN Arya Organic headphone.",
+      "source" : "ASR",
+      "posted" : "2026-12-08"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "HIFIMAN",
+      "model" : "Arya Organic",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/looking-for-a-replacement-for-my-hifiman-arya-organic-headphone.74879/",
+      "title" : "Looking for a replacement for my HIFIMAN Arya Organic headphone.",
+      "source" : "ASR",
+      "posted" : "2026-12-08"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Topping",
+      "model" : "DX5 II",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/dx5-ii-over-bluetooth-le-from-linux-home-assistant.74893/",
+      "title" : "DX5 II over Bluetooth LE from Linux / Home Assistant",
+      "source" : "ASR",
+      "posted" : "2026-12-08"
+    }, {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/i-reverse-engineered-the-dx5-iis-control-protocol-and-built-a-linux-kernel-driver-desktop-slider-now-drives-the-real-analogue-volume.72834/",
+      "title" : "I reverse-engineered the DX5 II's control protocol and built a Linux kernel driver - desktop slider now drives the real analogue volume",
+      "source" : "ASR",
+      "posted" : "2026-12-08"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Drop & Airist Audio",
+      "model" : "R-2R DAC",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/fiio-k13-r2r-dac-and-headphone-amplifier-measurements-and-review.74877/",
+      "title" : "Fiio K13 R2R DAC and headphone amplifier: measurements and review",
+      "source" : "ASR",
+      "posted" : "2026-12-08"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "FiiO Electronics",
+      "model" : "KA11",
+      "type" : "AMP_DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/fiio-ka11-portable-dac-amp-review.68800/",
+      "title" : "FiiO KA11 Portable DAC/Amp Review",
+      "source" : "ASR",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "FiiO",
+      "model" : "KA11",
+      "type" : "AMP_DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/fiio-ka11-portable-dac-amp-review.68800/",
+      "title" : "FiiO KA11 Portable DAC/Amp Review",
+      "source" : "ASR",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "ZMF",
+      "model" : "Auteur",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/zmf-auteur-thread.862918/",
+      "title" : "ZMF Auteur Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-08"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "AKG",
+      "model" : "K371",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/akg-k361-k371.916764/",
+      "title" : "AKG K361/K371",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-07"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "AKG",
+      "model" : "K361",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/akg-k361-k371.916764/",
+      "title" : "AKG K361/K371",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-07"
+    } ]
+  } ]
+}
