@@ -1,0 +1,106 @@
+{
+  "title" : "Daily feed 2026-12-09",
+  "gathered" : "2026-12-09",
+  "window" : {
+    "from" : "2026-12-08",
+    "to" : "2026-12-09"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "brand" : "Sennheiser",
+      "model" : "HD 660S2",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/sennheiser-hd660s2-bass-extension-question.74908/",
+      "title" : "Sennheiser HD660s2 Bass extension question",
+      "source" : "ASR",
+      "posted" : "2026-12-09"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "HIFIMAN",
+      "model" : "Arya",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/hifiman-arya-review-headphone.27824/",
+      "title" : "Hifiman Arya Review (headphone)",
+      "source" : "ASR",
+      "posted" : "2026-12-09"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Sennheiser",
+      "model" : "HD 800 S",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/amp-recommendations-for-the-sennheiser-hd800s.72899/",
+      "title" : "Amp recommendations for the Sennheiser HD800s?",
+      "source" : "ASR",
+      "posted" : "2026-12-09"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "E1DA",
+      "model" : "#9039S",
+      "type" : "AMP_DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/e1da-9039s-balanced-portable-dac-amp-review.72593/",
+      "title" : "E1DA #9039S Balanced Portable DAC/Amp Review",
+      "source" : "ASR",
+      "posted" : "2026-12-09"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Audio-Technica",
+      "model" : "ATH-R50x",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/audio-technica-ath-r50x-and-ath-r30x-impressions-thread.976108/",
+      "title" : "Audio-Technica ATH-R50x and ATH-R30x Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-08"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "ZMF",
+      "model" : "Aeolus",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/zmf-aeolus-impressions-thread.890441/",
+      "title" : "ZMF Aeolus Impressions thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-08"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Campfire Audio",
+      "model" : "Trifecta",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/campfire-audio-trifecta.965801/",
+      "title" : "Campfire Audio Trifecta",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-09"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Sennheiser",
+      "model" : "IE 900",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-ie900-review-measurements-harman-target-talk.957709/",
+      "title" : "Sennheiser IE900 Review, Measurements, & Harman Target Talk",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-09"
+    } ]
+  } ]
+}
