@@ -1,0 +1,195 @@
+{
+  "title" : "Daily feed 2026-12-10",
+  "gathered" : "2026-12-10",
+  "window" : {
+    "from" : "2026-12-09",
+    "to" : "2026-12-10"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "AMP_DAC",
+      "model" : "KA15",
+      "brand" : "FiiO Electronics"
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/fiio-ka15-portable-dac-headphone-amp-review.62928/",
+      "title" : "FIIO KA15 Portable DAC & Headphone Amp Review",
+      "source" : "ASR",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "HE6",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-he6-wifi.981839/",
+      "title" : "HiFiMan HE6 WiFi",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "HE-6",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-he6-wifi.981839/",
+      "title" : "HiFiMan HE6 WiFi",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "HD490 Pro",
+      "brand" : "Sennheiser"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/closed-version-of-the-hd-490-pro-unveiled-hd-480-pro.980102/",
+      "title" : "Closed version of the HD 490 PRO unveiled (HD 480 PRO)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "HD 490 Pro",
+      "brand" : "Sennheiser"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/closed-version-of-the-hd-490-pro-unveiled-hd-480-pro.980102/",
+      "title" : "Closed version of the HD 490 PRO unveiled (HD 480 PRO)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "NDH30",
+      "brand" : "Neumann"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/neumann-ndh-30.963439/",
+      "title" : "Neumann NDH 30",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "NDH20",
+      "brand" : "Neumann"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/neumann-ndh-20.898630/",
+      "title" : "Neumann NDH 20",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "ATH-AWKT",
+      "brand" : "Audio-Technica"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/audio-technica-ath-awkt-announcement-thread.920326/",
+      "title" : "Audio-Technica ATH-AWKT Announcement Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    }, {
+      "url" : "https://www.head-fi.org/threads/audio-technica-ath-awkt-vs-ath-awas-%E2%80%93-my-listening-impressions.982190/",
+      "title" : "Audio-Technica ATH-AWKT vs. ATH-AWAS – My Listening Impressions",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "PX7 S3",
+      "brand" : "Bowers & Wilkins"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/b-w-px7-s3-vs-px8-vs-px8-s2.978185/",
+      "title" : "B&W PX7 s3 vs PX8 vs PX8 s2?",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "AirPods Pro",
+      "brand" : "Apple"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/new-apple-airpods-pro-3-2025.977980/",
+      "title" : "New Apple AirPods Pro 3 (2025)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "AirPods",
+      "brand" : "Apple"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/new-apple-airpods-pro-3-2025.977980/",
+      "title" : "New Apple AirPods Pro 3 (2025)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "IER-Z1R",
+      "brand" : "Sony"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sony-ier-z1r.886120/",
+      "title" : "SONY IER-Z1R",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "FH7S",
+      "brand" : "FiiO"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/fiio-fh7s-vs-qoa-margarita.982195/",
+      "title" : "FiiO FH7S vs QoA Margarita",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-10"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "Astrolith",
+      "brand" : "Campfire Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/astrolith-official-thread-new-dual-planar-magnetic-iem-by-campfire-audio.973713/",
+      "title" : "Astrolith Official Thread - New Dual Planar Magnetic IEM by Campfire Audio",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-09"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "Perl Pro",
+      "brand" : "Denon"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/denon-perl-pro-vs-b-w-pi7.971536/",
+      "title" : "Denon Perl Pro vs B&W Pi7",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-09"
+    } ]
+  } ]
+}
