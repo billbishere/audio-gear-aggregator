@@ -1,0 +1,58 @@
+{
+  "title" : "Daily feed 2026-12-11",
+  "gathered" : "2026-12-11",
+  "window" : {
+    "from" : "2026-12-10",
+    "to" : "2026-12-11"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "brand" : "Audeze",
+      "type" : "HEADPHONE",
+      "model" : "Maxwell"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/audeze-maxwell-2-xb-and-ps-shipping-now-anc-version-in-spring-26.979074/",
+      "title" : "Audeze Maxwell 2 XB and PS - Shipping Now - ANC Version In Spring '26",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-11"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "FlipEars",
+      "type" : "IEM",
+      "model" : "Aether"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/flipears-iems-line-up-aether-artha-aurora-impressions-and-discussions.971948/",
+      "title" : "FlipEars IEMs Line-up - Aether/Artha/Aurora - Impressions and Discussions",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-11"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Kiwi Ears",
+      "type" : "IEM",
+      "model" : "Quintet"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/the-kiwi-ears-quintet-thread.968844/",
+      "title" : "The Kiwi ears Quintet Thread:",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-11"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Schiit",
+      "type" : "DAC",
+      "model" : "Modi"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/schiit-modi-5-impressions-thread.978894/",
+      "title" : "Schiit Modi 5 - Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-11"
+    } ]
+  } ]
+}
