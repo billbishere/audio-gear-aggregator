@@ -1,0 +1,58 @@
+{
+  "title" : "Daily feed 2026-12-12",
+  "gathered" : "2026-12-12",
+  "window" : {
+    "from" : "2026-12-11",
+    "to" : "2026-12-12"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "model" : "E3",
+      "type" : "HEADPHONE",
+      "brand" : "Dan Clark Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/dan-clark-audio-e3-review-interview-measurements-impressions.970772/",
+      "title" : "Dan Clark Audio E3 Review: Interview, Measurements, Impressions",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-12"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Arya",
+      "type" : "HEADPHONE",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-arya-arya-stealth-arya-organic-impressions-thread.890421/",
+      "title" : "HIFIMAN Arya - Arya Stealth - Arya Organic :: Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-12"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Arya Organic",
+      "type" : "HEADPHONE",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-arya-arya-stealth-arya-organic-impressions-thread.890421/",
+      "title" : "HIFIMAN Arya - Arya Stealth - Arya Organic :: Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-12"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "N9 Hybrid",
+      "type" : "HEADPHONE",
+      "brand" : "AKG"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/akg-n9-hybrid.974456/",
+      "title" : "AKG N9 Hybrid",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-12"
+    } ]
+  } ]
+}
