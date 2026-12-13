@@ -1,0 +1,164 @@
+{
+  "title" : "Daily feed 2026-12-13",
+  "gathered" : "2026-12-13",
+  "window" : {
+    "from" : "2026-12-12",
+    "to" : "2026-12-13"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "model" : "Elex",
+      "type" : "HEADPHONE",
+      "brand" : "Focal"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/massdrop-x-focal-elex-review-measurements.867615/",
+      "title" : "Massdrop x Focal Elex Review & Measurements",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-13"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "K812",
+      "type" : "HEADPHONE",
+      "brand" : "AKG"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/akg-k812-pro-underrated.850415/",
+      "title" : "AKG K812 Pro, underrated?",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-13"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Audivina",
+      "type" : "HEADPHONE",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-audivina-le.977566/",
+      "title" : "HiFiMAN Audivina LE",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-13"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "ATH-R70xa",
+      "type" : "HEADPHONE",
+      "brand" : "Audio-Technica"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/audio-technica-ath-r70xa.975616/",
+      "title" : "Audio-Technica ATH-R70xa",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-13"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "SR-007",
+      "type" : "HEADPHONE",
+      "brand" : "Stax"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/stax-sr-007-vs-sr-007-mk2-vote-only-if-you-have-heard-both.442433/",
+      "title" : "Stax SR-007 vs SR-007 Mk2. VOTE ONLY IF YOU HAVE HEARD BOTH",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-13"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "MDR-MV1",
+      "type" : "HEADPHONE",
+      "brand" : "Sony"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sony-mdr-mv1.967749/",
+      "title" : "Sony MDR-MV1",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-12"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "KSE1500",
+      "type" : "IEM",
+      "brand" : "Shure"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/shure-kse1500-review-shure-kse1500-sound-isolating-electrostatic-earphones.785377/",
+      "title" : "Shure KSE1500 Review - Shure KSE1500 Sound Isolating Electrostatic Earphones",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-13"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "MEST",
+      "type" : "IEM",
+      "brand" : "Unique Melody"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/unique-melody-iem-discussion-thread-mest-mext-mentor-mason-etc.969539/",
+      "title" : "Unique Melody IEM discussion thread(MEST, MEXT, Mentor, Mason, etc.)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-12"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "SR11",
+      "type" : "IEM",
+      "brand" : "SWEEAR"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/fiio-sr11-streaming-music-receiver.973111/",
+      "title" : "[FIIO SR11] Streaming Music Receiver",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-13"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "R-2R DAC",
+      "type" : "DAC",
+      "brand" : "Drop & Airist Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/eversolo-dac-r8-r2r-dac.981934/",
+      "title" : "Eversolo DAC-R8 R2R DAC",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-13"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HE6",
+      "type" : "HEADPHONE",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.youtube.com/watch?v=pkx6fSns5sA",
+      "title" : "HE6 is actually pretty easy to EQ #headphones #hifi #audio #hifiman",
+      "source" : "YOUTUBE",
+      "posted" : "2026-12-13"
+    }, {
+      "url" : "https://www.youtube.com/watch?v=b1n4R4Mniac",
+      "title" : "A legend returns - Hifiman HE6 Remastered Review & HE6 Lineup Shootout!",
+      "source" : "YOUTUBE",
+      "posted" : "2026-12-13"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HE-6",
+      "type" : "HEADPHONE",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.youtube.com/watch?v=pkx6fSns5sA",
+      "title" : "HE6 is actually pretty easy to EQ #headphones #hifi #audio #hifiman",
+      "source" : "YOUTUBE",
+      "posted" : "2026-12-13"
+    }, {
+      "url" : "https://www.youtube.com/watch?v=b1n4R4Mniac",
+      "title" : "A legend returns - Hifiman HE6 Remastered Review & HE6 Lineup Shootout!",
+      "source" : "YOUTUBE",
+      "posted" : "2026-12-13"
+    } ]
+  } ]
+}
