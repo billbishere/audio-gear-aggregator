@@ -1,0 +1,166 @@
+{
+  "title" : "Daily feed 2026-12-15",
+  "gathered" : "2026-12-15",
+  "window" : {
+    "from" : "2026-12-13",
+    "to" : "2026-12-15"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "HD 650",
+      "brand" : "Sennheiser"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-hd650-massdrop-hd6xx-impressions-thread.197776/",
+      "title" : "Sennheiser HD650 & Massdrop HD6XX Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-14"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "HD 6XX",
+      "brand" : "Sennheiser"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-hd650-massdrop-hd6xx-impressions-thread.197776/",
+      "title" : "Sennheiser HD650 & Massdrop HD6XX Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-14"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "K550",
+      "brand" : "AKG"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/the-akg-k550-impressions-and-discussion-thread.613707/",
+      "title" : "The AKG K550 Impressions and Discussion Thread!",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-14"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Atticus",
+      "brand" : "ZMF"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/atticus-and-eikon-the-new-dynamic-driver-headphones-from-zmf.821782/",
+      "title" : "ATTICUS and EIKON, the new dynamic driver headphones from ZMF",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-14"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Eikon",
+      "brand" : "ZMF"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/atticus-and-eikon-the-new-dynamic-driver-headphones-from-zmf.821782/",
+      "title" : "ATTICUS and EIKON, the new dynamic driver headphones from ZMF",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-14"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "DT 1770",
+      "brand" : "Beyerdynamic"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/beyerdynamic-dt-1770-product-info-discussion-and-impressions.776807/",
+      "title" : "Beyerdynamic DT-1770: Product Info, Discussion and Impressions",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-14"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "T1",
+      "brand" : "Beyerdynamic"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/beyerdynamic-t1-3rd-gen-out-now.938562/",
+      "title" : "Beyerdynamic T1 3rd Gen out now",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-13"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "Zenith",
+      "brand" : "KZ"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/knowledge-zenith-kz-impressions-thread.698148/",
+      "title" : "Knowledge Zenith (KZ) impressions thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-14"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "Andromeda",
+      "brand" : "Campfire Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/andromeda-5-by-campfire-audio-official-thread.982231/",
+      "title" : "Andromeda 5 by Campfire Audio (Official Thread)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-14"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "model" : "R-2R DAC",
+      "brand" : "Drop & Airist Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/audio-gd-r2r-dac-thread.862053/",
+      "title" : "Audio-gd R2R DAC Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-14"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "AMP",
+      "model" : "ZA3",
+      "brand" : "Fosi Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hot-rodded-fosi-audio-za3-upgraded-with-three-burson-v7-vivid-op-amps.982227/",
+      "title" : "Hot-Rodded Fosi Audio ZA3: Upgraded with Three Burson V7 Vivid Op-Amps",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-14"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "model" : "ZD3",
+      "brand" : "Fosi Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/fosi-audio-zd3-my-perspective-review.975565/",
+      "title" : "Fosi Audio ZD3 - my perspective (review)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-14"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "model" : "DAC",
+      "brand" : "N/A"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/gustard-dac-r26-balanced-decoder-r2r-1bit-dual-native-decoding-music-bridge.963630/",
+      "title" : "GUSTARD DAC-R26 Balanced Decoder R2R+1Bit Dual Native Decoding Music Bridge",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-13"
+    } ]
+  } ]
+}
