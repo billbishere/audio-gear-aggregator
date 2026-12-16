@@ -8,9 +8,45 @@
   "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
   "items" : [ {
     "gear" : {
-      "model" : "Ether 2",
+      "brand" : "Yamaha",
       "type" : "HEADPHONE",
-      "brand" : "Dan Clark Audio"
+      "model" : "YH-5000SE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/yamaha-yh-5000se-%E2%80%94-a-flagship-from-an-orthodynamic-headphones-veteran.964970/",
+      "title" : "Yamaha YH-5000SE — a flagship from an orthodynamic headphones veteran!",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-16"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Audeze",
+      "type" : "HEADPHONE",
+      "model" : "LCD-2"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/audeze-lcd-2-impressions-thread.509710/",
+      "title" : "Audeze LCD-2 Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-16"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Sennheiser",
+      "type" : "HEADPHONE",
+      "model" : "HD 600"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-hd-600-impressions-thread.538255/",
+      "title" : "Sennheiser HD 600 Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-16"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Dan Clark Audio",
+      "type" : "HEADPHONE",
+      "model" : "Ether 2"
     },
     "threads" : [ {
       "url" : "https://www.head-fi.org/threads/ether-2-impressions-and-discussion.890282/",
@@ -20,9 +56,9 @@
     } ]
   }, {
     "gear" : {
-      "model" : "K340",
+      "brand" : "AKG",
       "type" : "HEADPHONE",
-      "brand" : "AKG"
+      "model" : "K340"
     },
     "threads" : [ {
       "url" : "https://www.head-fi.org/threads/akg-k340-electrostatic-phones.412126/",
@@ -32,21 +68,9 @@
     } ]
   }, {
     "gear" : {
-      "model" : "LCD-2",
+      "brand" : "SoundMAGIC",
       "type" : "HEADPHONE",
-      "brand" : "Audeze"
-    },
-    "threads" : [ {
-      "url" : "https://www.head-fi.org/threads/audeze-lcd-2-impressions-thread.509710/",
-      "title" : "Audeze LCD-2 Impressions Thread",
-      "source" : "HEAD_FI",
-      "posted" : "2026-12-15"
-    } ]
-  }, {
-    "gear" : {
-      "model" : "HP100",
-      "type" : "HEADPHONE",
-      "brand" : "SoundMAGIC"
+      "model" : "HP100"
     },
     "threads" : [ {
       "url" : "https://www.head-fi.org/threads/grado-signature-hp100-se.974679/",
@@ -56,9 +80,9 @@
     } ]
   }, {
     "gear" : {
-      "model" : "SRH840A",
+      "brand" : "Shure",
       "type" : "HEADPHONE",
-      "brand" : "Shure"
+      "model" : "SRH840A"
     },
     "threads" : [ {
       "url" : "https://www.head-fi.org/threads/shure-srh840a.961580/",
@@ -68,33 +92,33 @@
     } ]
   }, {
     "gear" : {
-      "model" : "XBA-Z5",
+      "brand" : "Sony",
       "type" : "IEM",
-      "brand" : "Sony"
+      "model" : "XBA-Z5"
     },
     "threads" : [ {
       "url" : "https://www.head-fi.org/threads/sonys-new-2014-flagship-iem-xba-z5.733404/",
       "title" : "Sony's New 2014 flagship IEM   -   XBA Z5",
       "source" : "HEAD_FI",
-      "posted" : "2026-12-15"
+      "posted" : "2026-12-16"
     } ]
   }, {
     "gear" : {
-      "model" : "DAC",
+      "brand" : "N/A",
       "type" : "DAC",
-      "brand" : "N/A"
+      "model" : "DAC"
     },
     "threads" : [ {
       "url" : "https://www.head-fi.org/threads/lta-aero-dac-linear-tube-audio%E2%80%99s-first-ever-digital-to-analog-converter-world%E2%80%99s-first-dac-using-zotl-technology-reviews-in-the-thread.972761/",
       "title" : "LTA Aero Dac. Linear Tube Audio’s first-ever digital-to-analog converter, world’s first DAC using ZOTL technology. Reviews in the Thread.",
       "source" : "HEAD_FI",
-      "posted" : "2026-12-15"
+      "posted" : "2026-12-16"
     } ]
   }, {
     "gear" : {
-      "model" : "R-2R DAC",
+      "brand" : "Drop & Airist Audio",
       "type" : "DAC",
-      "brand" : "Drop & Airist Audio"
+      "model" : "R-2R DAC"
     },
     "threads" : [ {
       "url" : "https://www.head-fi.org/threads/go-for-a-bolder-flavor-fiio-r2r-dac-tube-buffer-warmer-r2r.978475/",
