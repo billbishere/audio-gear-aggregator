@@ -1,0 +1,106 @@
+{
+  "title" : "Daily feed 2026-12-16",
+  "gathered" : "2026-12-16",
+  "window" : {
+    "from" : "2026-12-15",
+    "to" : "2026-12-16"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "model" : "Ether 2",
+      "type" : "HEADPHONE",
+      "brand" : "Dan Clark Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/ether-2-impressions-and-discussion.890282/",
+      "title" : "ETHER 2: Impressions and Discussion",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-16"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "K340",
+      "type" : "HEADPHONE",
+      "brand" : "AKG"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/akg-k340-electrostatic-phones.412126/",
+      "title" : "AKG K340 Electrostatic Phones",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-15"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "LCD-2",
+      "type" : "HEADPHONE",
+      "brand" : "Audeze"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/audeze-lcd-2-impressions-thread.509710/",
+      "title" : "Audeze LCD-2 Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-15"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HP100",
+      "type" : "HEADPHONE",
+      "brand" : "SoundMAGIC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/grado-signature-hp100-se.974679/",
+      "title" : "Grado Signature HP100 SE",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-15"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "SRH840A",
+      "type" : "HEADPHONE",
+      "brand" : "Shure"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/shure-srh840a.961580/",
+      "title" : "Shure SRH840a",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-15"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "XBA-Z5",
+      "type" : "IEM",
+      "brand" : "Sony"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sonys-new-2014-flagship-iem-xba-z5.733404/",
+      "title" : "Sony's New 2014 flagship IEM   -   XBA Z5",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-15"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "DAC",
+      "type" : "DAC",
+      "brand" : "N/A"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/lta-aero-dac-linear-tube-audio%E2%80%99s-first-ever-digital-to-analog-converter-world%E2%80%99s-first-dac-using-zotl-technology-reviews-in-the-thread.972761/",
+      "title" : "LTA Aero Dac. Linear Tube Audio’s first-ever digital-to-analog converter, world’s first DAC using ZOTL technology. Reviews in the Thread.",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-15"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "R-2R DAC",
+      "type" : "DAC",
+      "brand" : "Drop & Airist Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/go-for-a-bolder-flavor-fiio-r2r-dac-tube-buffer-warmer-r2r.978475/",
+      "title" : "Go for a Bolder Flavor, FIIO R2R DAC + Tube Buffer WARMER R2R",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-15"
+    } ]
+  } ]
+}
