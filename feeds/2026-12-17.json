@@ -1,0 +1,75 @@
+{
+  "title" : "Daily feed 2026-12-17",
+  "gathered" : "2026-12-17",
+  "window" : {
+    "from" : "2026-12-16",
+    "to" : "2026-12-17"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "brand" : "HEDD",
+      "model" : "HEDDphone",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hedd-announces-heddphone-with-amt-technology.906270/",
+      "title" : "HEDD Announces HEDDphone With AMT Technology",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-17"
+    }, {
+      "url" : "https://www.head-fi.org/threads/hedd-d1-heddphone-with-first-in-world-tpcd-driver-technology-discussion-thread.978402/",
+      "title" : "HEDD D1 - HEDDphone with first in world TPCD-Driver Technology - Discussion Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-17"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Audeze",
+      "model" : "MM-100",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/audeze-mm-100.967558/",
+      "title" : "Audeze MM-100",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-16"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Sennheiser",
+      "model" : "HD 660S2",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-hd-660s2-thread.966685/",
+      "title" : "Sennheiser HD 660S2 thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-16"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Audio-Technica",
+      "model" : "ATH-ADX3000",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/audio-technica-ath-adx3000-coming-in-late-2024.973804/",
+      "title" : "Audio-Technica ATH-ADX3000 - Coming in late 2024",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-16"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "N/A",
+      "model" : "DAC",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/denafrips-erato-dac.981191/",
+      "title" : "Denafrips Erato DAC",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-16"
+    } ]
+  } ]
+}
