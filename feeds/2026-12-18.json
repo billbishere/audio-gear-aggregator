@@ -1,0 +1,123 @@
+{
+  "title" : "Daily feed 2026-12-18",
+  "gathered" : "2026-12-18",
+  "window" : {
+    "from" : "2026-12-17",
+    "to" : "2026-12-18"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "model" : "FT1",
+      "type" : "HEADPHONE",
+      "brand" : "FiiO"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/fiio-ft1.974052/",
+      "title" : "FiiO FT1",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-18"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Px8",
+      "type" : "HEADPHONE",
+      "brand" : "Bowers & Wilkins"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/bowers-wilkins-px8-s2-headphones.978534/",
+      "title" : "Bowers & Wilkins Px8 S2 Headphones",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-18"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Audio Hi-X65",
+      "type" : "HEADPHONE",
+      "brand" : "Austrian"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/new-austrian-audio-hi-x65.957774/",
+      "title" : "New - Austrian Audio Hi-X65",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-17"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Sharona",
+      "type" : "IEM",
+      "brand" : "JH Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/jh-audio-sharona-discussion-and-impressions-thread.963201/",
+      "title" : "JH Audio - Sharona - Discussion and Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-18"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "MEST Mk2",
+      "type" : "IEM",
+      "brand" : "Unique Melody"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/calling-all-mest-mk2-owners-um-mest-mk2-tips-help.965006/",
+      "title" : "CALLING ALL MEST MK2 OWNERS! UM MEST MK2 Tips Help!",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-17"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Gaia",
+      "type" : "IEM",
+      "brand" : "AME"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/ame-custom-flagships-gaia-raven-mousa-igris-impressions-thread.972806/",
+      "title" : "AME Custom: Flagships Gaia, Raven, Mousa, Igris Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-17"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Mousa",
+      "type" : "IEM",
+      "brand" : "AME"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/ame-custom-flagships-gaia-raven-mousa-igris-impressions-thread.972806/",
+      "title" : "AME Custom: Flagships Gaia, Raven, Mousa, Igris Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-17"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "R-2R DAC",
+      "type" : "DAC",
+      "brand" : "Drop & Airist Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/holo-audio-spring-r2r-dac.810065/",
+      "title" : "Holo Audio Spring R2R DAC",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-18"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "AMP",
+      "brand" : "SpeakerPower",
+      "model" : "HTB-700 subwoofer",
+      "msrp" : "549",
+      "msrp_currency" : "USD",
+      "tags" : "asr-reviewed, asr-recommended, speaker-amp",
+      "notes" : "Measured by Audio Science Review: SINAD 72 dB (amirm, 2026-12-17), recommended."
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/speakerpower-htb-700-subwoofer-amp-review.75075/",
+      "title" : "ASR review: SpeakerPower HTB-700 subwoofer",
+      "source" : "ASR",
+      "posted" : "2026-12-17",
+      "snippet" : "Measured by amirm: SINAD 72 dB, recommended."
+    } ]
+  } ]
+}
