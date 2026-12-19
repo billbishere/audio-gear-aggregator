@@ -1,0 +1,63 @@
+{
+  "title" : "Daily feed 2026-12-19",
+  "gathered" : "2026-12-19",
+  "window" : {
+    "from" : "2026-12-18",
+    "to" : "2026-12-19"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "AEON Core",
+      "brand" : "Dan Clark Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/dan-clark-audio-aeon-core-the-engineering-the-measurements-the-interview.980511/",
+      "title" : "Dan Clark Audio AEON CORE: The Engineering, The Measurements, The Interview",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-18"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Stellia",
+      "brand" : "Focal"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/focal-stellia-review-measurements-interview-head-fi-tv.899912/",
+      "title" : "Focal Stellia Review, Measurements, Interview - Head-Fi TV",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-18"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "Annihilator",
+      "brand" : "Elysian"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/elysian-annihilator-2023.967761/",
+      "title" : "Elysian Annihilator 2023",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-19"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "AMP",
+      "brand" : "FiiO Electronics",
+      "model" : "CLASS A",
+      "msrp" : "380",
+      "msrp_currency" : "USD",
+      "tags" : "asr-reviewed, asr-recommended, multifunction",
+      "notes" : "Measured by Audio Science Review: SINAD 97 dB (NTTY, 2026-12-18), recommended."
+    },
+    "threads" : [ {
+      "url" : "https://www.audiosciencereview.com/forum/index.php?threads/fiio-class-a-preamp-hpa-review-ntty.75087/",
+      "title" : "ASR review: FiiO Electronics CLASS A",
+      "source" : "ASR",
+      "posted" : "2026-12-18",
+      "snippet" : "Measured by NTTY: SINAD 97 dB, recommended."
+    } ]
+  } ]
+}
