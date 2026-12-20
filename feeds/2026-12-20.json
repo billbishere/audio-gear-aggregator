@@ -1,0 +1,70 @@
+{
+  "title" : "Daily feed 2026-12-20",
+  "gathered" : "2026-12-20",
+  "window" : {
+    "from" : "2026-12-19",
+    "to" : "2026-12-20"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Bathys",
+      "brand" : "Focal"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/side-by-side-comparison-airpods-max-b-o-h95-dali-io-6-b-w-px8-ml-5909-m-d-mw75-focal-bathys-and-more.958727/",
+      "title" : "Side By Side Comparison - AirPods Max, B&O H95, Dali iO-6, B&W PX8, ML 5909, M&D MW75, Focal Bathys and more",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-19"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "IO-6",
+      "brand" : "Dali"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/side-by-side-comparison-airpods-max-b-o-h95-dali-io-6-b-w-px8-ml-5909-m-d-mw75-focal-bathys-and-more.958727/",
+      "title" : "Side By Side Comparison - AirPods Max, B&O H95, Dali iO-6, B&W PX8, ML 5909, M&D MW75, Focal Bathys and more",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-19"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "Traillii",
+      "brand" : "Oriolus"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/oriolus-traillii-electrostatic-hybrid-iem-discussion-thread.956460/",
+      "title" : "Oriolus Traillii Electrostatic Hybrid IEM discussion thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-19"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "model" : "R-2R DAC",
+      "brand" : "Drop & Airist Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/laiv-harmony-r2r-dac-impression-and-reviews.972522/",
+      "title" : "LAiV Harmony R2R DAC Impression and Reviews",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-20"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "model" : "DAC",
+      "brand" : "N/A"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/laiv-harmony-r2r-dac-impression-and-reviews.972522/",
+      "title" : "LAiV Harmony R2R DAC Impression and Reviews",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-20"
+    } ]
+  } ]
+}
