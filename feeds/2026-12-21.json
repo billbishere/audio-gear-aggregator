@@ -1,0 +1,87 @@
+{
+  "title" : "Daily feed 2026-12-21",
+  "gathered" : "2026-12-21",
+  "window" : {
+    "from" : "2026-12-20",
+    "to" : "2026-12-21"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "model" : "FT7",
+      "brand" : "FiiO",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/fiio-ft7-flagship-planar-magnetic-headphone.976440/",
+      "title" : "FiiO FT7 - Flagship Planar Magnetic Headphone",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-21"
+    }, {
+      "url" : "https://www.head-fi.org/threads/fiio-open-back-planar-headphones-ft7.976582/",
+      "title" : "FIIO Open-Back Planar Headphones FT7",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-21"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Bokeh",
+      "brand" : "ZMF",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/zmf-bokeh-open-back-headphones.974425/",
+      "title" : "ZMF Bokeh - Open Back Headphones",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-21"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "MDR-MA900",
+      "brand" : "Sony",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sony-mdr-ma900-impressions-thread.663121/",
+      "title" : "Sony MDR MA900 Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-21"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Isabellae",
+      "brand" : "Oriolus",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/oriolus-isabellae-dd-iem-discussion-thread.958122/",
+      "title" : "Oriolus Isabellae DD IEM discussion thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-21"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "M500",
+      "brand" : "KEF",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sony-marks-return-to-iem-market-with-ier-m500-release.980806/",
+      "title" : "Sony marks return to IEM market with IER-M500 release",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-20"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Bifrost",
+      "brand" : "Schiit",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/schiit-bifrost-3.981255/",
+      "title" : "Schiit Bifrost 3",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-21"
+    } ]
+  } ]
+}
