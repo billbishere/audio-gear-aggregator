@@ -1,0 +1,70 @@
+{
+  "title" : "Daily feed 2026-12-22",
+  "gathered" : "2026-12-22",
+  "window" : {
+    "from" : "2026-12-21",
+    "to" : "2026-12-22"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "model" : "Poet",
+      "brand" : "Meze",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/meze-audio-poet-official-impressions-and-discussion-thread.975928/",
+      "title" : "Meze Audio POET - Official impressions and discussion thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-22"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "MK12",
+      "brand" : "Hidizs",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hidizs-mk12-turris-thoughts.978458/",
+      "title" : "Hidizs MK12 Turris Thoughts",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-22"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "EAH-AZ100",
+      "brand" : "Technics",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/technics-eah-az100-reviews-impressions.975497/",
+      "title" : "Technics EAH-AZ100 - Reviews & Impressions",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-22"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "R-2R DAC",
+      "brand" : "Drop & Airist Audio",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-serenade-himalaya-pro-r2r-dac-headamp-all-in-one.968690/",
+      "title" : "Hifiman Serenade - Himalaya Pro R2R DAC headamp all-in-one",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-21"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "DAC",
+      "brand" : "N/A",
+      "type" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-serenade-himalaya-pro-r2r-dac-headamp-all-in-one.968690/",
+      "title" : "Hifiman Serenade - Himalaya Pro R2R DAC headamp all-in-one",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-21"
+    } ]
+  } ]
+}
