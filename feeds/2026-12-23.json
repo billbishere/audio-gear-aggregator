@@ -1,0 +1,58 @@
+{
+  "title" : "Daily feed 2026-12-23",
+  "gathered" : "2026-12-23",
+  "window" : {
+    "from" : "2026-12-22",
+    "to" : "2026-12-23"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "brand" : "AKG",
+      "model" : "K240 Monitor",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/k-240-monitor-to-df-modification.416858/",
+      "title" : "K 240 Monitor to DF modification",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-23"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Sennheiser",
+      "model" : "HD 820",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-hd820.846244/",
+      "title" : "Sennheiser HD820",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-22"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "ZMF",
+      "model" : "Auteur",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/zmf-auteur-thread.862918/",
+      "title" : "ZMF Auteur Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-22"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Apple",
+      "model" : "AirPods",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/new-apple-airpods-5-september-2026.981377/",
+      "title" : "New Apple AirPods 5 (September 2026)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-23"
+    } ]
+  } ]
+}
