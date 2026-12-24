@@ -1,0 +1,106 @@
+{
+  "title" : "Daily feed 2026-12-24",
+  "gathered" : "2026-12-24",
+  "window" : {
+    "from" : "2026-12-23",
+    "to" : "2026-12-24"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "AH-D9200",
+      "brand" : "Denon"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/denon-ah-d9200-2018-flagship-impressions-thread.882028/",
+      "title" : "Denon AH-D9200 - 2018 Flagship - Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-24"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Edition XS",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-edition-xs-launched.960155/",
+      "title" : "Hifiman Edition XS Launched",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-24"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "T5",
+      "brand" : "Beyerdynamic"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/beyerdynamic-t5-3rd-generation.940660/",
+      "title" : "Beyerdynamic T5 (3rd Generation)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-24"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "SRH1540",
+      "brand" : "Shure"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/shure-srh1540-review.702042/",
+      "title" : "Shure SRH1540 Review",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-24"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "PX 100 II",
+      "brand" : "Sennheiser"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/px100-ii-review-discussion-thread.593796/",
+      "title" : "PX100-II Review | Discussion Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-23"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "PX 100",
+      "brand" : "Sennheiser"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/px100-ii-review-discussion-thread.593796/",
+      "title" : "PX100-II Review | Discussion Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-23"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "Trifecta",
+      "brand" : "Campfire Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/campfire-audio-trifecta.965801/",
+      "title" : "Campfire Audio Trifecta",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-23"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "AMP_DAC",
+      "model" : "Mojo 2",
+      "brand" : "Chord Electronics"
+    },
+    "threads" : [ {
+      "url" : "https://www.youtube.com/watch?v=wz83nLVNhf8",
+      "title" : "Don't Like the Chord Mojo 2? Buy One of These Instead",
+      "source" : "YOUTUBE",
+      "posted" : "2026-12-24"
+    } ]
+  } ]
+}
