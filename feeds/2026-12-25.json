@@ -1,0 +1,70 @@
+{
+  "title" : "Daily feed 2026-12-25",
+  "gathered" : "2026-12-25",
+  "window" : {
+    "from" : "2026-12-24",
+    "to" : "2026-12-25"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "model" : "HD490 Pro",
+      "type" : "HEADPHONE",
+      "brand" : "Sennheiser"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/closed-version-of-the-hd-490-pro-unveiled-hd-480-pro.980102/",
+      "title" : "Closed version of the HD 490 PRO unveiled (HD 480 PRO)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-24"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HD 490 Pro",
+      "type" : "HEADPHONE",
+      "brand" : "Sennheiser"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/closed-version-of-the-hd-490-pro-unveiled-hd-480-pro.980102/",
+      "title" : "Closed version of the HD 490 PRO unveiled (HD 480 PRO)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-24"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "AirPods Pro",
+      "type" : "IEM",
+      "brand" : "Apple"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/new-apple-airpods-pro-3-2025.977980/",
+      "title" : "New Apple AirPods Pro 3 (2025)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-25"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "AirPods",
+      "type" : "IEM",
+      "brand" : "Apple"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/new-apple-airpods-pro-3-2025.977980/",
+      "title" : "New Apple AirPods Pro 3 (2025)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-25"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Astral",
+      "type" : "IEM",
+      "brand" : "Kiwi Ears"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/new-1dd-6ba-hybrid-kiwi-ears-astral-299-00.976619/",
+      "title" : "New 1DD+6BA Hybrid Kiwi ears Astral $299.00",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-24"
+    } ]
+  } ]
+}
