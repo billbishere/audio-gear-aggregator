@@ -1,0 +1,22 @@
+{
+  "title" : "Daily feed 2026-12-26",
+  "gathered" : "2026-12-26",
+  "window" : {
+    "from" : "2026-12-25",
+    "to" : "2026-12-26"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "DAC",
+      "brand" : "Topping",
+      "model" : "D900"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/topping-d900-thoughts-and-reviews.974176/",
+      "title" : "Topping D900 Thoughts and Reviews",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-25"
+    } ]
+  } ]
+}
