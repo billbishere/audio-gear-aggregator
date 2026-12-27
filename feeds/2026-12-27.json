@@ -1,0 +1,70 @@
+{
+  "title" : "Daily feed 2026-12-27",
+  "gathered" : "2026-12-27",
+  "window" : {
+    "from" : "2026-12-26",
+    "to" : "2026-12-27"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "N9 Hybrid",
+      "brand" : "AKG"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/akg-n9-hybrid.974456/",
+      "title" : "AKG N9 Hybrid",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-27"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Empyrean",
+      "brand" : "Meze"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/meze-empyrean-ii.970441/",
+      "title" : "Meze EMPYREAN II",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-26"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Empyrean II",
+      "brand" : "Meze"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/meze-empyrean-ii.970441/",
+      "title" : "Meze EMPYREAN II",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-26"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "model" : "DAC",
+      "brand" : "N/A"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/from-analog-to-digital-%E2%80%94-a-hunt-for-a-fatigue-free-dac.981518/",
+      "title" : "From Analog to Digital — A Hunt for a Fatigue-Free DAC",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-27"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "AR5000",
+      "brand" : "AUNE"
+    },
+    "threads" : [ {
+      "url" : "https://www.youtube.com/watch?v=XPjCc-l4KHA",
+      "title" : "Don't get the wrong one! Aune AR3000 vs AR5000 Mk2 Comparison Impressions #audiophile #headphones",
+      "source" : "YOUTUBE",
+      "posted" : "2026-12-26"
+    } ]
+  } ]
+}
