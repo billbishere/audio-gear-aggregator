@@ -1,0 +1,142 @@
+{
+  "title" : "Daily feed 2026-12-28",
+  "gathered" : "2026-12-28",
+  "window" : {
+    "from" : "2026-12-27",
+    "to" : "2026-12-28"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "model" : "T1",
+      "type" : "HEADPHONE",
+      "brand" : "Beyerdynamic"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/new-beyerdynamic-t1-2nd-generation.776332/",
+      "title" : "New Beyerdynamic T1  (2nd Generation)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-28"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "NDH20",
+      "type" : "HEADPHONE",
+      "brand" : "Neumann"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/neumann-ndh-20.898630/",
+      "title" : "Neumann NDH 20",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-28"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HE6",
+      "type" : "HEADPHONE",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-he6-remastered.980436/",
+      "title" : "HiFiMan - HE6 Remastered",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-28"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "HE-6",
+      "type" : "HEADPHONE",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-he6-remastered.980436/",
+      "title" : "HiFiMan - HE6 Remastered",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-28"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "VSD1",
+      "type" : "IEM",
+      "brand" : "VSonic"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hedd-dx-vs-d1-and-aune-ar9000-ar3000-dunu-arashi.982330/",
+      "title" : "HEDD DX vs D1 (and Aune AR9000, AR3000, Dunu Arashi)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-27"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "ATH-R70x",
+      "type" : "HEADPHONE",
+      "brand" : "Audio-Technica"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/audio-technica-ath-r70x-in-depth-review-impressions.765004/",
+      "title" : "Audio-Technica ATH-R70x - In-Depth Review & Impressions",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-27"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "K872",
+      "type" : "HEADPHONE",
+      "brand" : "AKG"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/akgs-new-k872.803263/",
+      "title" : "AKG's new K872?",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-27"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Duality",
+      "type" : "IEM",
+      "brand" : "Nightjar"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/nightjar-acoustics-duality-impressions-and-discussion.975129/",
+      "title" : "Nightjar Acoustics Duality: Impressions and Discussion",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-27"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "SR11",
+      "type" : "IEM",
+      "brand" : "SWEEAR"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/fiio-sr11-streaming-music-receiver.973111/",
+      "title" : "[FIIO SR11] Streaming Music Receiver",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-28"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "Qutest",
+      "type" : "DAC",
+      "brand" : "Chord Electronics"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/chord-electronics-qutest-dac-official-thread.869417/",
+      "title" : "Chord Electronics Qutest DAC - Official Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-28"
+    } ]
+  }, {
+    "gear" : {
+      "model" : "R-2R DAC",
+      "type" : "DAC",
+      "brand" : "Drop & Airist Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.youtube.com/watch?v=iB8fCa2wFOk",
+      "title" : "Not Your Dad's R2R DAC (And It's Brilliant)",
+      "source" : "YOUTUBE",
+      "posted" : "2026-12-27"
+    } ]
+  } ]
+}
