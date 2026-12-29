@@ -1,0 +1,58 @@
+{
+  "title" : "Daily feed 2026-12-29",
+  "gathered" : "2026-12-29",
+  "window" : {
+    "from" : "2026-12-28",
+    "to" : "2026-12-29"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "brand" : "Sony",
+      "model" : "MDR-MV1",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sony-mdr-mv1.967749/",
+      "title" : "Sony MDR-MV1",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-29"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Focal",
+      "model" : "Clear",
+      "type" : "HEADPHONE"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/focal-clear-headphones.861727/",
+      "title" : "Focal Clear headphones",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-29"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Etymotic",
+      "model" : "ER4P",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/etymotic-er4p-ts-are-still-my-favorite-iems-in-my-collection-and-why-i-love-them.982341/",
+      "title" : "Etymotic ER4P/T's are still my favorite IEM's in my collection, and why I love them",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-29"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Sony",
+      "model" : "IER-Z1R",
+      "type" : "IEM"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sony-ier-z1r.886120/",
+      "title" : "SONY IER-Z1R",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-28"
+    } ]
+  } ]
+}
