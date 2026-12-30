@@ -1,0 +1,94 @@
+{
+  "title" : "Daily feed 2026-12-30",
+  "gathered" : "2026-12-30",
+  "window" : {
+    "from" : "2026-12-29",
+    "to" : "2026-12-30"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Bokeh",
+      "brand" : "ZMF"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/zmf-bokeh-closed-back-semi-portable.969961/",
+      "title" : "ZMF BOKEH - Closed Back (Semi-Portable)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-29"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Bokeh Closed",
+      "brand" : "ZMF"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/zmf-bokeh-closed-back-semi-portable.969961/",
+      "title" : "ZMF BOKEH - Closed Back (Semi-Portable)",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-29"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Arya",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-arya-arya-stealth-arya-organic-impressions-thread.890421/",
+      "title" : "HIFIMAN Arya - Arya Stealth - Arya Organic :: Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-29"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "Arya Organic",
+      "brand" : "HIFIMAN"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-arya-arya-stealth-arya-organic-impressions-thread.890421/",
+      "title" : "HIFIMAN Arya - Arya Stealth - Arya Organic :: Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-29"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "MDR-7506",
+      "brand" : "Sony"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/oh-noes-sony-mdr-7506-vintage-destroys-current-production.981930/",
+      "title" : "Oh noes... Sony MDR-7506 vintage destroys current production",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-29"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "Zenith",
+      "brand" : "KZ"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/knowledge-zenith-kz-impressions-thread.698148/",
+      "title" : "Knowledge Zenith (KZ) impressions thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-30"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "model" : "DAC",
+      "brand" : "N/A"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/gustard-dac-r26-balanced-decoder-r2r-1bit-dual-native-decoding-music-bridge.963630/",
+      "title" : "GUSTARD DAC-R26 Balanced Decoder R2R+1Bit Dual Native Decoding Music Bridge",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-29"
+    } ]
+  } ]
+}
