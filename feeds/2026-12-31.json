@@ -1,0 +1,70 @@
+{
+  "title" : "Daily feed 2026-12-31",
+  "gathered" : "2026-12-31",
+  "window" : {
+    "from" : "2026-12-30",
+    "to" : "2026-12-31"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "brand" : "Grado",
+      "type" : "HEADPHONE",
+      "model" : "RS1"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/3d-printed-faux-wood-grado-rs-1.982351/",
+      "title" : "3d printed faux wood Grado RS-1",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-31"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Sennheiser",
+      "type" : "HEADPHONE",
+      "model" : "HD 800 S"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-engineer-laughing-at-hd800s-is-this-real.982350/",
+      "title" : "Sennheiser engineer laughing at HD800S - is this real?",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-31"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "ZMF",
+      "type" : "HEADPHONE",
+      "model" : "Atticus"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/atticus-and-eikon-the-new-dynamic-driver-headphones-from-zmf.821782/",
+      "title" : "ATTICUS and EIKON, the new dynamic driver headphones from ZMF",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-30"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "ZMF",
+      "type" : "HEADPHONE",
+      "model" : "Eikon"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/atticus-and-eikon-the-new-dynamic-driver-headphones-from-zmf.821782/",
+      "title" : "ATTICUS and EIKON, the new dynamic driver headphones from ZMF",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-30"
+    } ]
+  }, {
+    "gear" : {
+      "brand" : "Etymotic",
+      "type" : "IEM",
+      "model" : "ER4SR"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/etymotic-er4sr-assembled-in-vietnam.932917/",
+      "title" : "Etymotic ER4SR \"Assembled in Vietnam\"",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-30"
+    } ]
+  } ]
+}
