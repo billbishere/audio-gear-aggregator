@@ -1,0 +1,94 @@
+{
+  "title" : "Daily feed 2027-01-01",
+  "gathered" : "2027-01-01",
+  "window" : {
+    "from" : "2026-12-31",
+    "to" : "2027-01-01"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "HEDDphone",
+      "brand" : "HEDD"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hedd-d1-heddphone-with-first-in-world-tpcd-driver-technology-discussion-thread.978402/",
+      "title" : "HEDD D1 - HEDDphone with first in world TPCD-Driver Technology - Discussion Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-01"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "YH-5000SE",
+      "brand" : "Yamaha"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/yamaha-yh-5000se-%E2%80%94-a-flagship-from-an-orthodynamic-headphones-veteran.964970/",
+      "title" : "Yamaha YH-5000SE — a flagship from an orthodynamic headphones veteran!",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-01"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "NDH30",
+      "brand" : "Neumann"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/neumann-ndh-30.963439/",
+      "title" : "Neumann NDH 30",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-01"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "model" : "HD 660S2",
+      "brand" : "Sennheiser"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-hd-660s2-thread.966685/",
+      "title" : "Sennheiser HD 660S2 thread",
+      "source" : "HEAD_FI",
+      "posted" : "2026-12-31"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "model" : "ER4S",
+      "brand" : "Etymotic"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/etymotic-er4s-p-the-gold-standard-are-still-my-favorite-iems-in-my-collection-and-why-i-love-them.982341/",
+      "title" : "Etymotic ER4S/P (The Gold Standard) are still my favorite IEM's in my collection, and why I love them!",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-01"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "model" : "R-2R DAC",
+      "brand" : "Drop & Airist Audio"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/musician-audio-pegasus-r2r-dac.942618/",
+      "title" : "Musician Audio Pegasus R2R DAC",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-01"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "model" : "DAC",
+      "brand" : "N/A"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/musician-audio-pegasus-r2r-dac.942618/",
+      "title" : "Musician Audio Pegasus R2R DAC",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-01"
+    } ]
+  } ]
+}
