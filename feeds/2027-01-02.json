@@ -1,0 +1,94 @@
+{
+  "title" : "Daily feed 2027-01-02",
+  "gathered" : "2027-01-02",
+  "window" : {
+    "from" : "2027-01-01",
+    "to" : "2027-01-02"
+  },
+  "method" : "Thread and video titles from 13 forum, Reddit and YouTube feeds, kept when they name known gear.",
+  "items" : [ {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "brand" : "HIFIMAN",
+      "model" : "HE-400"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hifiman-he-400-impressions-and-discussion-thread.604583/",
+      "title" : "**Hifiman HE-400 Impressions and Discussion Thread**",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-02"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "brand" : "Sennheiser",
+      "model" : "HD 600"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/sennheiser-hd-600-impressions-thread.538255/",
+      "title" : "Sennheiser HD 600 Impressions Thread",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-02"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "brand" : "Sennheiser",
+      "model" : "HD 6XX"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/hd6xx-to-something-a-bit-more-fancy.981412/",
+      "title" : "HD6XX to something a bit more fancy",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-01"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "HEADPHONE",
+      "brand" : "Focal",
+      "model" : "Bathys"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/focal-bathys-hi-fi-bluetooth-anc-headphones-early-impressions.965153/",
+      "title" : "Focal Bathys Hi-Fi Bluetooth & ANC Headphones: Early Impressions",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-02"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "brand" : "Etymotic",
+      "model" : "ER4P"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/review-etymotic-er4p-er4s-the-living-legends.506087/",
+      "title" : "[REVIEW] Etymotic ER4P / ER4S - The Living Legends",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-01"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "IEM",
+      "brand" : "Etymotic",
+      "model" : "ER4S"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/review-etymotic-er4p-er4s-the-living-legends.506087/",
+      "title" : "[REVIEW] Etymotic ER4P / ER4S - The Living Legends",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-01"
+    } ]
+  }, {
+    "gear" : {
+      "type" : "DAC",
+      "brand" : "N/A",
+      "model" : "DAC"
+    },
+    "threads" : [ {
+      "url" : "https://www.head-fi.org/threads/lta-aero-dac-linear-tube-audio%E2%80%99s-first-ever-digital-to-analog-converter-world%E2%80%99s-first-dac-using-zotl-technology-reviews-in-the-thread.972761/",
+      "title" : "LTA Aero Dac. Linear Tube Audio’s first-ever digital-to-analog converter, world’s first DAC using ZOTL technology. Reviews in the Thread.",
+      "source" : "HEAD_FI",
+      "posted" : "2027-01-02"
+    } ]
+  } ]
+}
